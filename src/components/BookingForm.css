@@ -1,0 +1,100 @@
+/* ===== Little Lemon Brand Colors =====
+   Primary Dark Green:  #495E57
+   Primary Lemon Yellow: #F4CE14
+   Secondary Salmon:     #EE9972
+   Secondary Peach:      #FBDABB
+*/
+
+.booking-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(73, 94, 87, 0.15);
+}
+
+.booking-form__title {
+  color: #495e57;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 700;
+  color: #495e57;
+  margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #495e57;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #333333;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #f4ce14;
+  box-shadow: 0 0 0 3px rgba(244, 206, 20, 0.4);
+}
+
+/* High-contrast error styling for invalid fields */
+.form-group input[aria-invalid="true"],
+.form-group select[aria-invalid="true"] {
+  border-color: #d62828;
+  box-shadow: 0 0 0 3px rgba(214, 40, 40, 0.2);
+}
+
+.error-message {
+  display: block;
+  margin-top: 0.4rem;
+  color: #d62828;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.submit-button {
+  margin-top: 0.5rem;
+  padding: 0.85rem 1rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #333333;
+  background-color: #f4ce14;
+  border: 2px solid #f4ce14;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #495e57;
+  color: #f4ce14;
+  border-color: #495e57;
+}
+
+.submit-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.submit-button:disabled {
+  background-color: #e6e6e6;
+  border-color: #cccccc;
+  color: #888888;
+  cursor: not-allowed;
+}
